@@ -18,3 +18,18 @@ A Retrieval-Augmented Generation (RAG) assistant that answers questions only fro
 | LLM | Groq (openai/gpt-oss-20b); key read from Streamlit secrets (GROQ_API_KEY) |
 
 ## Run locally
+
+Create .streamlit/secrets.toml with: GROQ_API_KEY = "your_key"
+
+
+## Deploy on Streamlit Community Cloud
+1. Push the project to a public GitHub repo (without secrets.toml).
+2. Deploy the repo on Streamlit Community Cloud with app.py as the main file.
+3. In Advanced settings -> Secrets, add: GROQ_API_KEY = "your_key"
+
+## Sample documents
+sample_docs/ has one file of each type: cia_triad.txt, authentication_and_malware.docx, cryptography_basics.pdf, security_glossary.csv. They are written by me and contain no private data.
+
+## Limitations
+- No OCR, so scanned PDFs are not supported.
+- Very short or vague questions may be refused.
