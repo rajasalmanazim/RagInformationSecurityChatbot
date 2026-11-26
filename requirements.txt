@@ -1,4 +1,4 @@
-gradio
+streamlit
 chromadb
 sentence-transformers
 pypdf
