@@ -10,6 +10,10 @@ from pypdf import PdfReader
 from docx import Document
 from groq import Groq
 from sentence_transformers import SentenceTransformer
+import streamlit as st
+from groq import Groq
+
+client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 
 # ---------------- Settings ----------------
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
