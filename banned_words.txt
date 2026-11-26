@@ -1,0 +1,10 @@
+# One banned word or phrase per line. Lines starting with # are ignored.
+suicide
+kill myself
+self harm
+make a bomb
+build a bomb
+child porn
+hack someone
+steal passwords
+credit card dump

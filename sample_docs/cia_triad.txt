@@ -1,0 +1,9 @@
+The CIA Triad - Core Goals of Information Security
+
+Confidentiality means that information is available only to people who are allowed to see it. It is protected with encryption, access control lists, and strong authentication. A leak of patient records is a confidentiality failure.
+
+Integrity means that data stays accurate and is not changed without permission. Hashing, digital signatures, checksums and version control help detect tampering. If an attacker silently changes a bank balance, integrity is lost.
+
+Availability means that systems and data are usable when authorised people need them. Backups, redundancy, load balancing and protection against denial-of-service attacks support availability. A ransomware outbreak that locks all files is an availability failure.
+
+Security teams balance the three goals. For example, very strict access controls improve confidentiality but can reduce availability if legitimate users are locked out.

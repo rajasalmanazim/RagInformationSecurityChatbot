@@ -1,0 +1,13 @@
+term,definition,category
+Firewall,A network device or software that filters traffic using security rules.,Network
+IDS,Intrusion Detection System that monitors traffic and alerts on suspicious activity.,Network
+VPN,Virtual Private Network that creates an encrypted tunnel over a public network.,Network
+Phishing,A fraudulent message that tricks users into revealing credentials or installing malware.,Attack
+SQL Injection,An attack that inserts malicious SQL into an input field to read or change a database.,Attack
+DoS,Denial of Service attack that floods a system so legitimate users cannot access it.,Attack
+Man-in-the-Middle,An attacker secretly intercepts and possibly alters communication between two parties.,Attack
+Salt,A random value added to a password before hashing to defeat rainbow tables.,Crypto
+AES,"Advanced Encryption Standard, a symmetric block cipher with 128, 192 or 256 bit keys.",Crypto
+RSA,An asymmetric algorithm that relies on the difficulty of factoring large numbers.,Crypto
+Least Privilege,Giving users only the minimum access needed to do their job.,Principle
+Zero Day,A vulnerability that is unknown to the vendor and has no patch yet.,Vulnerability
